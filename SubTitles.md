@@ -40,5 +40,6 @@ Merci à tous
 | 8       | 2        | FSidoroff aka PapiSido| OK   | oui   |
 | 8       | 3        | IsabellePoirier  | OK     | oui      |
 | 8       | 4        | IsabellePoirier  | OK     | oui      |
-| 8       | 5        | IsabellePoirier  | en cours          |
+| 8       | 5        | IsabellePoirier  | OK     |
+| 8       | 6        | IsabellePoirier  | en cours
 | 8       | 8        | PapiSido         | en cours          |
