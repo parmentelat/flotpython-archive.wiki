@@ -1,3 +1,5 @@
 Welcome to the flotpython wiki!
 
-SubTitles
+Only used for this page:
+
+https://github.com/parmentelat/flotpython/wiki/SubTitles
