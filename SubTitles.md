@@ -16,7 +16,7 @@ Cette page est destinée à suivre le travail sur le sous-titrage
 
 ### Publier votre travail
 
-Créez votre fork, ajouter votre fichier dans votre fork et créez un pull request ici. J'ai aussi [essayé d'expliquer un peu p[us le procédé ici](https://github.com/parmentelat/flotpython/issues/35).
+Créez votre fork, ajouter votre fichier dans votre fork et créez un pull request ici. J'ai aussi [essayé d'expliquer un peu plus le procédé ici](https://github.com/parmentelat/flotpython/issues/35).
 
 Merci à tous 
 
