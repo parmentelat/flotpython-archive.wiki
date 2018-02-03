@@ -1,18 +1,22 @@
 Cette page est destinée à suivre le travail sur le sous-titrage
 
-Mode d'emploi:
+### Mode d'emploi:
 
 * Lorsque vous commencez un sous-titre, ajoutez un ligne avec votre pseudo FUN
 * Lorsque vous avez fini, modifiez la ligne en question pour mettre OK
 * Pour me faire passer votre travail, créez un pull request dans github
 * Je rajoute 'dans FUN' lorsque je l'ai mis en ligne
 
-Notes:
+### Notes:
 
 * faire attention à ce que chaque fragment tienne dans le bandeau noir en bas; 
 * en pratique ça veut dire de ne pas faire des fragments de plus de quelques secondes; 10 secondes c'est trop long
 * ce n'est pas facile de savoir à l'avance bien sûr; si vous êtes intéressé je vous conseille de faire un premier sous-titre, et d'attendre de le voir en ligne pour vous rendre compte du rendu, avant de passer aux suivants.
 * nous aurons très probablement le budget pour faire faire ce travail par des pros pour la session 2, alors ne vous épuisez pas à la tâche :) 
+
+### Publier votre travail
+
+Créez votre fork, ajouter votre fichier dans votre fork et créez un pull request ici. J'ai aussi [essayé d'expliquer un peu p[us le procédé ici](https://github.com/parmentelat/flotpython/issues/35).
 
 Merci à tous 
 
