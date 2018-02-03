@@ -34,12 +34,12 @@ Merci à tous
 | 6       | 7        | Carine07         | OK     | oui      |
 | 6       | 8        | Carine07         | OK     | oui      |
 |---------|----------|------------------|--------|----------|
-| 7       | 1        | Carine07         | OK     |          |
+| 7       | 1        | Carine07         | OK     | oui      |
 |---------|----------|------------------|--------|----------|
 | 8       | 1        | IsabellePoirier  | OK     | oui      |
-| 8       | 2        | FSidoroff aka PapiSido| OK   | oui   |
+| 8       | 2        | FSidoroff aka PapiSido| OK  | oui    |
 | 8       | 3        | IsabellePoirier  | OK     | oui      |
 | 8       | 4        | IsabellePoirier  | OK     | oui      |
-| 8       | 5        | IsabellePoirier  | OK     |
-| 8       | 6        | IsabellePoirier  | en cours
-| 8       | 8        | PapiSido         | en cours          |
+| 8       | 5        | IsabellePoirier  | OK     | oui      |
+| 8       | 6        | IsabellePoirier  | en cours |     |
+| 8       | 8        | PapiSido         | en cours |     |
