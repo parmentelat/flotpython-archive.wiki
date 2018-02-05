@@ -25,30 +25,30 @@ Merci à tous
 # avancement 
 
 | semaine | séquence | qui              | statut |  FUN |
-|---------|----------|------------------|--------|----------|
-| 1       | 1        | JeanG07          | OK     | oui      |
+|---------|----------|------------------|--------|------|
+| 1       | 1        | JeanG07          | OK     | oui  |
 | 1       | 2        | Mathieu Roesch   | OK     | ***c'est où ?*** |
-| 1       | 5        | IsabellePoirier  | OK     | oui      |
-| 1       | 6        | IsabellePoirier  | OK     | oui      |
-|---------|----------|------------------|--------|----------|
-| 2       | 1        | JeanG07          | OK     | oui      |
-| 2       | 2a       | JeanG07          | OK     | oui      |
-| 2       | 2b       | JeanG07          | OK     | oui      |
-| 2       | 3        | IsabellePoirier  | en cours | 
-|---------|----------|------------------|--------|----------|
-| 6       | 7        | Carine07         | OK     | oui      |
-| 6       | 8        | Carine07         | OK     | oui      |
-|---------|----------|------------------|--------|----------|
-| 7       | 1        | Carine07         | OK     | oui      |
-|---------|----------|------------------|--------|----------|
-| 8       | 1        | IsabellePoirier  | OK     | oui      |
-| 8       | 2        | FSidoroff aka PapiSido| OK  | oui    |
-| 8       | 3        | IsabellePoirier  | OK     | oui      |
-| 8       | 4        | IsabellePoirier  | OK     | oui      |
-| 8       | 5        | IsabellePoirier  | OK     | oui      |
-| 8       | 6        | IsabellePoirier  | OK     |
-| 8       | 7        | IsabellePoirier  | OK     |
-| 8       | 8        | PapiSido         | en cours |     |
-| 8       | 9        | IsabellePoirier  | OK     |
-|---------|----------|------------------|--------|----------|
-| 9       | 1        | Carine07         | OK     |          |
+| 1       | 5        | IsabellePoirier  | OK     | oui  |
+| 1       | 6        | IsabellePoirier  | OK     | oui  |
+|---------|----------|------------------|--------|------|
+| 2       | 1        | JeanG07          | OK     | oui  |
+| 2       | 2a       | JeanG07          | OK     | oui  |
+| 2       | 2b       | JeanG07          | OK     | oui  |
+| 2       | 3        | IsabellePoirier  | en cours |    |
+|---------|----------|------------------|--------|------|
+| 6       | 7        | Carine07         | OK     | oui  |
+| 6       | 8        | Carine07         | OK     | oui  |
+|---------|----------|------------------|--------|------|
+| 7       | 1        | Carine07         | OK     | oui  |
+|---------|----------|------------------|--------|------|
+| 8       | 1        | IsabellePoirier  | OK     | oui  |
+| 8       | 2        | FSidoroff aka PapiSido| OK | oui |
+| 8       | 3        | IsabellePoirier  | OK     | oui  |
+| 8       | 4        | IsabellePoirier  | OK     | oui  |
+| 8       | 5        | IsabellePoirier  | OK     | oui  |
+| 8       | 6        | IsabellePoirier  | OK     | oui  |
+| 8       | 7        | IsabellePoirier  | OK     | oui  |
+| 8       | 8        | PapiSido         | en cours |    |
+| 8       | 9        | IsabellePoirier  | OK     | oui  |
+|---------|----------|------------------|--------|------|
+| 9       | 1        | Carine07         | OK     | oui  |
