@@ -48,6 +48,6 @@ Merci à tous
 | 8       | 6        | IsabellePoirier  | OK     |
 | 8       | 7        | IsabellePoirier  | OK     |
 | 8       | 8        | PapiSido         | en cours |     |
-| 8       | 9        | IsabellePoirier  | en cours |
+| 8       | 9        | IsabellePoirier  | OK     |
 |---------|----------|------------------|--------|----------|
 | 9       | 1        | Carine07         | OK     |          |
