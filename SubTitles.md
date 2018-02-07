@@ -35,7 +35,8 @@ Merci à tous
 | 2       | 2a       | JeanG07          | OK     | oui  |
 | 2       | 2b       | JeanG07          | OK     | oui  |
 | 2       | 3        | IsabellePoirier  | OK     |      |
-| 2       | 4        | IsabellePoirier  | en cours |      |
+| 2       | 4        | IsabellePoirier  | OK mais pas encore envoyé
+| 2       | 5        | IsabellePoirier  | en cours|      |
 |---------|----------|------------------|--------|------|
 | 6       | 7        | Carine07         | OK     | oui  |
 | 6       | 8        | Carine07         | OK     | oui  |
