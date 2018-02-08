@@ -5,7 +5,7 @@ Cette page est destinée à suivre le travail sur le sous-titrage
 * Lorsque vous commencez un sous-titre, ajoutez un ligne avec votre pseudo FUN
 * Lorsque vous avez fini, modifiez la ligne en question pour mettre OK
 * Pour me faire passer votre travail, créez un pull request dans github
-* Je rajoute 'dans FUN' lorsque je l'ai mis en ligne
+* Je rajoute *oui* dans la colonne **FUN** lorsque je l'ai mis en ligne
 
 ### Notes:
 
