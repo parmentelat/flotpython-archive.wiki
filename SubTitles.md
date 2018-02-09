@@ -37,7 +37,8 @@ Merci à tous
 | 2       | 3        | IsabellePoirier  | OK     | oui  |
 | 2       | 4        | IsabellePoirier  | OK     | oui  |
 | 2       | 5        | IsabellePoirier  | OK     | oui  |
-| 2       | 6        | IsabellePoirier  | en cours|      |
+| 2       | 6        | IsabellePoirier  | OK     |
+| 2       | 7        | IsabellePoirier  | en cours|      |
 |---------|----------|------------------|--------|------|
 | 6       | 7        | Carine07         | OK     | oui  |
 | 6       | 8        | Carine07         | OK     | oui  |
