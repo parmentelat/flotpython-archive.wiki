@@ -37,12 +37,12 @@ Merci à tous
 | 2       | 3        | IsabellePoirier  | OK     | oui  |
 | 2       | 4        | IsabellePoirier  | OK     | oui  |
 | 2       | 5        | IsabellePoirier  | OK     | oui  |
-| 2       | 6        | IsabellePoirier  | OK     |      |
-| 2       | 7        | IsabellePoirier  | OK     |      |
-| 2       | 8        | IsabellePoirier  | OK     |      |
+| 2       | 6        | IsabellePoirier  | OK     | oui  |
+| 2       | 7        | IsabellePoirier  | OK     | oui  |
+| 2       | 8        | IsabellePoirier  | OK     | oui  |
 |---------|----------|------------------|--------|------|
-| 3       | 1a       | IsabellePoirier  | OK     |      |
-| 3       | 1b       | IsabellePoirier  | OK     |      |
+| 3       | 1a       | IsabellePoirier  | OK     | oui  |
+| 3       | 1b       | IsabellePoirier  | OK     | oui  |
 | 3       | 2        | IsabellePoirier  | en cours|     |
 |---------|----------|------------------|--------|------|
 | 6       | 7        | Carine07         | OK     | oui  |
