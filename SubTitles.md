@@ -44,7 +44,7 @@ Merci à tous
 | 3       | 1a       | IsabellePoirier  | OK     | oui  |
 | 3       | 1b       | IsabellePoirier  | OK     | oui  |
 | 3       | 2        | IsabellePoirier  | OK     | oui  |
-| 3       | 3        | IsabellePoirier  | OK     |      |
+| 3       | 3        | IsabellePoirier  | OK     | oui  |
 | 3       | 4        | IsabellePoirier  | en cours|     |
 |---------|----------|------------------|--------|------|
 | 6       | 7        | Carine07         | OK     | oui  |
