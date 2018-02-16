@@ -48,8 +48,12 @@ Merci à tous
 | 3       | 4        | IsabellePoirier  | OK     | oui  |
 | 3       | 5        | IsabellePoirier  | OK     | oui  |
 | 3       | 6        | IsabellePoirier  | OK     | oui  |
-| 3       | 7        | IsabellePoirier  | en cours|     |
+| 3       | 7        | IsabellePoirier  | OK     |      |
 | 3       | 8        | IsabellePoirier  | en cours|     |
+|---------|----------|------------------|--------|------|
+| 4       | 1        | IsabellePoirier  | en cours|     |
+| 4       | 2        | IsabellePoirier  | en cours|     |
+| 4       | 3        | IsabellePoirier  | en cours|     |
 |---------|----------|------------------|--------|------|
 | 6       | 7        | Carine07         | OK     | oui  |
 | 6       | 8        | Carine07         | OK     | oui  |
