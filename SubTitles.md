@@ -61,7 +61,7 @@ Merci à tous
 | 6       | 7        | Carine07         | OK     | oui  |
 | 6       | 8        | Carine07         | OK     | oui  |
 |---------|----------|------------------|--------|------|
-| 7       | 1        | Carine07         | OK     | ou i  |
+| 7       | 1        | Carine07         | OK     | oui  |
 |---------|----------|------------------|--------|------|
 | 8       | 1        | IsabellePoirier  | OK     | oui  |
 | 8       | 2        | PapiSido         | OK     | oui  |
