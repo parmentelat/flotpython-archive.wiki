@@ -28,13 +28,13 @@ Merci à tous
 
 # avancement 
 
-| semaine | séquence | qui              | statut |  FUN |
-|---------|----------|------------------|--------|------|
+| semaine | séquence | qui              | statut |  FUN | commentaire |
+|---------|----------|------------------|--------|------|-------------|
 | 1       | 1        | JeanG07          | OK     | oui  |
-| 1       | 2        | Mathieu Roesch   | OK     | ***c'est où ?*** |
+| 1       | 2        | ~~Mathieu Roesch~~ | ~~OK~~ | | ***c'est où ?*** | 
 | 1       | 5        | IsabellePoirier  | OK     | oui  |
 | 1       | 6        | IsabellePoirier  | OK     | oui  |
-|---------|----------|------------------|--------|------|
+|---------|----------|------------------|--------|------|----------|
 | 2       | 1        | JeanG07          | OK     | oui  |
 | 2       | 2a       | JeanG07          | OK     | oui  |
 | 2       | 2b       | JeanG07          | OK     | oui  |
@@ -44,7 +44,7 @@ Merci à tous
 | 2       | 6        | IsabellePoirier  | OK     | oui  |
 | 2       | 7        | IsabellePoirier  | OK     | oui  |
 | 2       | 8        | IsabellePoirier  | OK     | oui  |
-|---------|----------|------------------|--------|------|
+|---------|----------|------------------|--------|------|----------|
 | 3       | 1a       | IsabellePoirier  | OK     | oui  |
 | 3       | 1b       | IsabellePoirier  | OK     | oui  |
 | 3       | 2        | IsabellePoirier  | OK     | oui  |
@@ -54,23 +54,23 @@ Merci à tous
 | 3       | 6        | IsabellePoirier  | OK     | oui  |
 | 3       | 7        | IsabellePoirier  | OK     | oui  |
 | 3       | 8        | IsabellePoirier  | OK     | oui  |
-|---------|----------|------------------|--------|------|
+|---------|----------|------------------|--------|------|----------|
 | 4       | 1        | IsabellePoirier  | OK     | oui  |
 | 4       | 2        | IsabellePoirier  | OK     | oui  |
 | 4       | 3        | IsabellePoirier  | OK     | oui  |
 | 4       | 4        | IsabellePoirier  | OK     | oui  |
 | 4       | 5        | IsabellePoirier  | OK     | oui  |
 | 4       | 6        | IsabellePoirier  | OK     | oui  |
-|---------|----------|------------------|--------|------|
+|---------|----------|------------------|--------|------|----------|
 | 5       | 1        | IsabellePoirier  | OK     | oui  |
 | 5       | 2        | IsabellePoirier  | OK     | oui  |
 | 5       | 3        | IsabellePoirier  | en cours|     |
-|---------|----------|------------------|--------|------|
+|---------|----------|------------------|--------|------|----------|
 | 6       | 7        | Carine07         | OK     | oui  |
 | 6       | 8        | Carine07         | OK     | oui  |
-|---------|----------|------------------|--------|------|
+|---------|----------|------------------|--------|------|----------|
 | 7       | 1        | Carine07         | OK     | oui  |
-|---------|----------|------------------|--------|------|
+|---------|----------|------------------|--------|------|----------|
 | 8       | 1        | IsabellePoirier  | OK     | oui  |
 | 8       | 2        | PapiSido         | OK     | oui  |
 | 8       | 3        | IsabellePoirier  | OK     | oui  |
@@ -78,9 +78,9 @@ Merci à tous
 | 8       | 5        | IsabellePoirier  | OK     | oui  |
 | 8       | 6        | IsabellePoirier  | OK     | oui  |
 | 8       | 7        | IsabellePoirier  | OK     | oui  |
-| 8       | 8        | PapiSido         |en cours|      |
+| 8       | 8        | ~~PapiSido~~     | ~~en cours~~ |      | pas de nouvelles récentes |
 | 8       | 9        | IsabellePoirier  | OK     | oui  |
-|---------|----------|------------------|--------|------|
+|---------|----------|------------------|--------|------|----------|
 | 9       | 1        | Carine07         | OK     | oui  |
 | 9       | 2        | Carine07         | OK     | oui  |
 | 9       | 3        | Carine07         | OK     | oui  |
