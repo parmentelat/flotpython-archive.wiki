@@ -85,4 +85,5 @@ Merci à tous
 | 9       | 2        | Carine07         | OK     | oui  |
 | 9       | 3        | Carine07         | OK     | oui  |
 | 9       | 4        | Carine07         | OK     | oui  |
-| 9       | 5        | Carine07         |en cours|      |
+| 9       | 5        | Carine07         | OK     |      |
+| 9       | 6        | Carine07         |en cours|      |
