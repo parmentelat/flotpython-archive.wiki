@@ -31,7 +31,8 @@ Merci à tous
 | semaine | séquence | qui              | statut |  FUN | commentaire |
 |-----|-----|-----|-----|-----|-----|
 | 1       | 1        | JeanG07          | OK     | oui  |
-| 1       | 2        | ~~Mathieu Roesch~~ | ~~OK~~ | | ***c'est où ?*** | 
+| 1       | 2        | ~~Mathieu Roesch~~ | ~~OK~~ | | ***c'est où ?*** |
+| 1       | 3        | IsabellePoirier  | en cours |    |
 | 1       | 5        | IsabellePoirier  | OK     | oui  |
 | 1       | 6        | IsabellePoirier  | OK     | oui  |
 |-----|-----|-----|-----|-----|-----|
@@ -76,7 +77,7 @@ Merci à tous
 | 6       | 3        | IsabellePoirier  | OK |    |
 | 6       | 4        | IsabellePoirier  | OK |    |
 | 6       | 5        | IsabellePoirier  | OK |    |
-| 6       | 6        | IsabellePoirier  | en cours |    |
+| 6       | 6        | IsabellePoirier  | OK |    |
 | 6       | 7        | Carine07         | OK     | oui  |
 | 6       | 8        | Carine07         | OK     | oui  |
 |-----|-----|-----|-----|-----|-----|
