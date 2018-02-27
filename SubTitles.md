@@ -32,8 +32,9 @@ Merci à tous
 |-----|-----|-----|-----|-----|-----|
 | 1       | 1        | JeanG07          | OK | oui  |
 | 1       | 2        | ~~Mathieu Roesch~~ | ~~OK~~ | | ***c'est où ?*** |
+| 1       | 2        | IsabellePoirier  | en cours |    |
 | 1       | 3        | IsabellePoirier  | OK |    |
-| 1       | 4        | IsabellePoirier  | en cours |    |
+| 1       | 4        | IsabellePoirier  | OK |    |
 | 1       | 5        | IsabellePoirier  | OK | oui  |
 | 1       | 6        | IsabellePoirier  | OK | oui  |
 |-----|-----|-----|-----|-----|-----|
