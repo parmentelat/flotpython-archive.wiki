@@ -32,7 +32,7 @@ Merci à tous
 |-----|-----|-----|-----|-----|-----|
 | 1       | 1        | JeanG07          | OK | oui  |
 | 1       | 2        | ~~Mathieu Roesch~~ | ~~OK~~ | | ***c'est où ?*** |
-| 1       | 2        | IsabellePoirier  | en cours |    |
+| 1       | 2        | IsabellePoirier  | OK |    |
 | 1       | 3        | IsabellePoirier  | OK |    |
 | 1       | 4        | IsabellePoirier  | OK |    |
 | 1       | 5        | IsabellePoirier  | OK | oui  |
@@ -93,6 +93,7 @@ Merci à tous
 | 8       | 6        | IsabellePoirier  | OK | oui  |
 | 8       | 7        | IsabellePoirier  | OK | oui  |
 | 8       | 8        | ~~PapiSido~~     | ~~en cours~~ |      | pas de nouvelles récentes |
+| 8       | 8        | IsabellePoirier  | en cours|   |
 | 8       | 9        | IsabellePoirier  | OK | oui  |
 |-----|-----|-----|-----|-----|-----|
 | 9       | 1        | Carine07         | OK | oui  |
