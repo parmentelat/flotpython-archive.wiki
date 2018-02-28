@@ -93,7 +93,7 @@ Merci à tous
 | 8       | 6        | IsabellePoirier  | OK | oui  |
 | 8       | 7        | IsabellePoirier  | OK | oui  |
 | 8       | 8        | ~~PapiSido~~     | ~~en cours~~ |      | pas de nouvelles récentes |
-| 8       | 8        | IsabellePoirier  | en cours|   |
+| 8       | 8        | IsabellePoirier  | OK|   |
 | 8       | 9        | IsabellePoirier  | OK | oui  |
 |-----|-----|-----|-----|-----|-----|
 | 9       | 1        | Carine07         | OK | oui  |
