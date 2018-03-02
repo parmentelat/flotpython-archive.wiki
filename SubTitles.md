@@ -99,7 +99,7 @@ Merci à tous
 | 9       | 3        | Carine07         | OK | oui |
 | 9       | 4        | Carine07         | OK | oui |
 | 9       | 5        | Carine07         | OK | oui |
-| 9       | 6        | Carine07         | OK |   |
+| 9       | 6        | Carine07         | OK | oui  |
 | **sous** | **titres** | **non** | **aboutis** |-----|-----|
 | 1       | 2        | ~~Mathieu Roesch~~ | ~~OK~~ | | ***c'est où ?*** |
 | 8       | 8        | ~~PapiSido~~     | ~~en cours~~ |      | pas de nouvelles récentes |
