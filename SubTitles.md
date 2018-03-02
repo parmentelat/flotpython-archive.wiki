@@ -1,8 +1,15 @@
 # Annonce importante
 
-J'ai besoin de pouvoir joindre par mail tous les contributeurs, pour régler les questions de licence et de crédits. J'invite notamment @carine07 et @PapiSido à me joindre par mail car je n'ai pas votre adresse - merci.
+J'ai besoin de pouvoir joindre par mail tous les contributeurs, pour régler les questions de licence et de crédits. J'invite notamment @PapiSido à me joindre par mail car je n'ai pas votre adresse - merci.
 
-Cette page est destinée à suivre le travail sur le sous-titrage
+# Travail terminé !
+
+***
+***
+***
+***
+
+
 
 ### Mode d'emploi:
 
